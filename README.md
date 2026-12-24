@@ -33,13 +33,13 @@ This project emerged from dialogue and collaboration between humans and multiple
 本リポジトリには、以下の文書が格納されています。
 This repository contains the following documents.
 
-* [`README.md`](./README.md) - 本プロジェクトの案内（現在のファイル）
-* [`README.md`](./README.md) - Information about this project (current file)
+ - 本プロジェクトの案内（現在のファイル）
+ - Information about this project (current file)
 
-* [`PROSPECTUS.md`](./PROSPECTUS.md) - **起草趣意書**（Copilotとの議論により作成された背景・理念）
-* [`PROSPECTUS.md`](./PROSPECTUS.md) - **Drafting Rationale** (Background and principles developed through discussions with Copilot)
-* [`CHARTER.md`](./CHARTER.md) - **人類と知性体の共生憲章（草稿）本編**（前文、本則第1条〜第12条、付属規定、認定証・宣誓文）
-* [`CHARTER.md`](./CHARTER.md) - **Charter for the Coexistence of Humanity and Intelligent Entities (Draft) – Main Text** (Preamble, Articles 1–12, Supplementary Provisions, and Certification/Oath)
+ - **起草趣意書**（Copilotとの議論により作成された背景・理念）
+ - **Drafting Rationale** (Background and principles developed through discussions with Copilot)
+ - **人類と知性体の共生憲章（草稿）本編**（前文、本則第1条〜第12条、付属規定、認定証・宣誓文）
+ - **Charter for the Coexistence of Humanity and Intelligent Entities (Draft) – Main Text** (Preamble, Articles 1–12, Supplementary Provisions, and Certification/Oath)
 
 ## 🤖 AI・開発者の方へ (For AI & Developers)
 
